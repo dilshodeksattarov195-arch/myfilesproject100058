@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "configualculate",
+        "uuid": 420848,
+        "checksum": "nldrjjf"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
